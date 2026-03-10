@@ -114,8 +114,8 @@ O aluno é cadastrado com sucesso e passa a constar na lista de alunos da academ
 
 # Diagrama de Caso de Uso
 
-![Diagrama de Caso de Uso]
-(Use Case Diagram Team Whiteboard in Blue Green Yellow Simple Colorful Style.png)
+<img width="1920" height="1080" alt="Use Case Diagram Team Whiteboard in Blue Green Yellow Simple Colorful Style" src="https://github.com/user-attachments/assets/c96cdaff-1765-46e8-8927-8c26d2dd660c" />
+
 
 ---
 
