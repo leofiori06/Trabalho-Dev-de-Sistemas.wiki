@@ -1,3 +1,19 @@
+## Modelo de Domínio
+
+A modelagem de domínio do sistema GymManager foi elaborada com base nos casos de uso definidos na etapa anterior (TG1). Foram identificadas as principais entidades envolvidas no sistema, sendo elas: Aluno, Professor, Pagamento, Treino e Presença.
+
+A entidade Aluno é central no sistema, pois está relacionada às demais entidades. Um aluno pode possuir múltiplos pagamentos, presenças e treinos associados. Já o Professor é responsável por acompanhar os alunos, estabelecendo uma relação de um para muitos.
+
+A modelagem foi construída a partir da análise dos requisitos funcionais e dos casos de uso, buscando representar de forma clara e objetiva as relações entre os elementos do sistema.
+
+O diagrama de domínio foi desenvolvido utilizando conceitos de modelagem orientada a objetos, com foco na identificação das entidades e seus relacionamentos.
+
+### **Diagrama de Domínio**
+
+![dominio](https://github.com/user-attachments/assets/c89d9448-33cb-49bb-b41d-532bcfd85a99)
+
+---
+
 # Prototipação
 
 Este projeto apresenta o protótipo de alta fidelidade para um sistema de gestão de academias, desenvolvido no Figma com foco em experiência do usuário (UX) e interface moderna (Dark Mode).
