@@ -45,3 +45,12 @@ Tela específica para visualização de dados e listagem de registros cadastrado
 * **Título "RELATÓRIO DE ALUNOS":** Indica que o usuário está na área de consulta de dados e métricas.
 * **Retângulos Ciano (#00FFFF):** Representam os **Registros Individuais** de cada aluno (Nome, Plano e Status).
 * **Estratégia de UX:** A cor ciano foi escolhida para diferenciar visualmente o que é um **Botão de Menu** (Página 2) do que é uma **Informação/Dado** (Página 3), otimizando a leitura rápida dos relatórios.
+
+
+---
+
+
+# Integrantes do Grupo
+
+- Leonardo Fiori  RA: 10736628
+- Felipe Berti  RA: 10738105
