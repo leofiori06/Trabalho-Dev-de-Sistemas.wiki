@@ -73,8 +73,7 @@ O *GymManager* é um sistema de gerenciamento para academias que permite o cadas
 
 # Diagrama de Caso de Uso
 
-<img width="100%" alt="Use Case Diagram Team Whiteboard in Blue Green Yellow Simple Colorful Style" src="https://github.com/user-attachments/assets/c96cdaff-1765-46e8-8927-8c26d2dd660c" />
-
+<img width="716" height="613" alt="Captura de tela 2026-03-31 202957" src="https://github.com/user-attachments/assets/ab769319-e331-4fd9-a255-2da9b273081c" />
 
 ---
 
