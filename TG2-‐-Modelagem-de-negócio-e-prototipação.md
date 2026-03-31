@@ -1,12 +1,14 @@
-## Modelo de Domínio
+## 1. Modelo de Domínio (UML Conceitual)
 
-A modelagem de domínio do sistema GymManager foi elaborada com base nos casos de uso definidos na etapa anterior (TG1). Foram identificadas as principais entidades envolvidas no sistema, sendo elas: Aluno, Professor, Pagamento, Treino e Presença.
+A modelagem de domínio do sistema *GymManager* foi elaborada com base nos casos de uso definidos na etapa anterior (TG1). A partir dessa análise, foram identificadas as principais entidades do sistema: *Aluno, Professor, Pagamento, Treino e Presença*.
 
-A entidade Aluno é central no sistema, pois está relacionada às demais entidades. Um aluno pode possuir múltiplos pagamentos, presenças e treinos associados. Já o Professor é responsável por acompanhar os alunos, estabelecendo uma relação de um para muitos.
+A entidade *Aluno* é central no sistema, pois se relaciona com as demais entidades. Um aluno pode possuir múltiplos pagamentos, registros de presença e treinos associados. A entidade *Professor* está relacionada aos alunos por meio de uma associação de um para muitos, sendo responsável pelo acompanhamento e orientação dos treinos.
 
-A modelagem foi construída a partir da análise dos requisitos funcionais e dos casos de uso, buscando representar de forma clara e objetiva as relações entre os elementos do sistema.
+As entidades *Pagamento, **Treino* e *Presença* foram definidas com base nas interações descritas nos casos de uso, representando respectivamente o controle financeiro, a definição de atividades físicas e o registro de frequência dos alunos.
 
-O diagrama de domínio foi desenvolvido utilizando conceitos de modelagem orientada a objetos, com foco na identificação das entidades e seus relacionamentos.
+O diagrama foi construído seguindo os conceitos de *UML Conceitual*, com foco na representação das entidades e seus relacionamentos, sem incluir detalhes de implementação. Dessa forma, foram removidos elementos técnicos como identificadores (IDs) e evitado o uso de notações de banco de dados.
+
+Além disso, foram utilizadas apenas associações simples entre as entidades, sem o uso de setas de navegabilidade, e adotada a notação de multiplicidade padrão da UML (por exemplo, 1 e *).
 
 ### **Diagrama de Domínio**
 
