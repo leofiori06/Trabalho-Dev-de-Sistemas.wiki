@@ -2,113 +2,72 @@
 
 ---
 
-# 1. Cenário de Negócio / Concepção
+## 1. Cenário de Negócio / Concepção
 
-## Problema ou oportunidade percebida
-Pequenas academias frequentemente realizam o controle de alunos, pagamentos e presença por meio de planilhas ou anotações manuais. Esse método pode gerar erros, perda de informações e dificuldade na organização dos dados, além de tornar o acompanhamento dos alunos menos eficiente.
+### Problema ou oportunidade percebida
+Pequenas academias frequentemente realizam o controle de alunos, pagamentos e presença por meio de planilhas ou anotações manuais. Esse método gera erros, perda de informações e dificuldade na organização, tornando o acompanhamento dos alunos ineficiente.
 
-## Razão ou justificativa da demanda
-Com o crescimento do número de alunos e da variedade de serviços oferecidos pelas academias, torna-se necessário utilizar um sistema que centralize e organize essas informações. Um sistema informatizado pode melhorar a gestão administrativa, reduzir erros e facilitar o acesso às informações importantes.
+### Razão ou justificativa da demanda
+Com o aumento da base de clientes, é necessário centralizar as informações. Um sistema informatizado melhora a gestão administrativa, reduz falhas humanas e facilita o acesso rápido a dados financeiros e de treino.
 
-## Descrição do produto de software
-O **GymManager** será um sistema de gerenciamento de academia que permitirá cadastrar alunos, controlar pagamentos de mensalidades, registrar presença e acompanhar os treinos de cada aluno. 
+### Descrição do produto de software
+O *GymManager* é um sistema de gerenciamento para academias que permite o cadastro de alunos, controle de mensalidades, registro de presença e acompanhamento de treinos. O objetivo é oferecer eficiência administrativa e uma melhor organização para funcionários e alunos.
 
-O objetivo do sistema é facilitar a administração da academia, melhorar a organização das informações e oferecer maior eficiência no controle das atividades realizadas.
+### Clientes, usuários e envolvidos
+* *Clientes:* Proprietário da academia.
+* *Usuários:* Recepcionista, Professor e Aluno.
+* *Envolvidos:* Administração, funcionários e alunos.
 
-## Clientes, usuários e envolvidos
-
-### Clientes
-- Proprietário da academia
-
-### Usuários do sistema
-- Recepcionista
-- Professor
-- Aluno
-
-### Envolvidos / Impactados
-- Administração da academia
-- Funcionários
-- Alunos
-
-## Critérios de qualidade do produto
-
-- **Usabilidade:** O sistema deve ser fácil de usar, permitindo que os usuários realizem suas tarefas sem dificuldade.
-- **Desempenho:** As operações devem ser realizadas rapidamente, garantindo respostas rápidas do sistema.
-- **Segurança:** Os dados dos alunos e da academia devem estar protegidos contra acessos não autorizados.
-- **Disponibilidade:** O sistema deve estar acessível sempre que necessário para os usuários.
-- **Confiabilidade:** As informações registradas devem ser corretas e consistentes.
+### Critérios de qualidade do produto
+* *Usabilidade:* Interface intuitiva para facilitar o uso diário.
+* *Desempenho:* Respostas rápidas em consultas de banco de dados.
+* *Segurança:* Controle de acesso por níveis de usuário (RLS).
+* *Disponibilidade:* Acesso estável durante o horário de funcionamento.
 
 ---
 
-# 2. Modelo de Caso de Uso
+## 2. Modelo de Caso de Uso
 
-## Atores do sistema
+### Atores do sistema
+* *Administrador / Recepcionista:* Gestão de cadastros e financeiro.
+* *Professor:* Gestão de treinos e frequência.
+* *Aluno:* Consulta de treinos e histórico.
 
-- **Administrador / Recepcionista** – Responsável por gerenciar informações administrativas da academia.
-- **Professor** – Responsável por acompanhar os alunos e registrar informações relacionadas aos treinos.
-- **Aluno** – Usuário que consulta suas informações de treino e frequência.
-
----
-
-## Casos de uso por ator
-
-### Administrador / Recepcionista
-- Cadastrar aluno
-- Atualizar dados do aluno
-- Registrar pagamento
-- Consultar alunos
-
-### Professor
-- Registrar presença
-- Visualizar alunos
-- Acompanhar treinos
-
-### Aluno
-- Visualizar treino
-- Consultar frequência
+### Descrição resumida dos casos de uso
+* *Cadastrar Aluno:* O Administrador solicita a inclusão de um novo aluno informando os dados obrigatórios, o sistema valida as informações, armazena os dados no banco e apresenta uma mensagem de confirmação de sucesso.
+* *Registrar Pagamento:* O Administrador informa os dados da transação financeira de um aluno, o sistema processa o recebimento, atualiza o status de inadimplência e exibe o comprovante na tela.
+* *Registrar Presença:* O Professor seleciona o aluno e a data da aula, o sistema registra a entrada no histórico de frequência e atualiza o contador de aulas do aluno.
+* *Visualizar Treino:* O Aluno acessa sua área restrita e solicita a ficha de exercícios, o sistema recupera o plano de treino atualizado pelo professor e o apresenta de forma organizada.
+* *Consultar Frequência:* O Aluno solicita seu relatório de presença, o sistema consulta o histórico de registros e exibe a lista de datas e horários em que o aluno compareceu à academia.
 
 ---
 
-## Descrição resumida dos casos de uso
+## 3. Caso de Uso Detalhado (Caso Crítico)
 
-**Cadastrar aluno**  
-Permite que o administrador registre um novo aluno no sistema.
+| Item | Descrição |
+| :--- | :--- |
+| *Caso de Uso:* | *UC01 – Cadastrar Aluno* |
+| *Ator Principal:* | Administrador / Recepcionista |
+| *Prioridade:* | Alta |
+| *Pré-condição:* | Usuário deve estar autenticado e com permissão de acesso. |
+| *Pós-condição:* | Aluno cadastrado com sucesso no sistema e notificado. |
 
-**Registrar pagamento**  
-Permite registrar o pagamento da mensalidade de um aluno.
+### Fluxo Principal
+1. O Administrador acessa o módulo "Alunos" e clica em "Novo Cadastro".
+2. O Sistema apresenta o formulário com campos de dados pessoais e de matrícula.
+3. O Administrador preenche as informações e confirma a operação.
+4. O Sistema valida se todos os campos obrigatórios foram preenchidos corretamente.
+5. O Sistema verifica se o CPF já existe na base de dados.
+6. O Sistema salva o registro no banco de dados.
+7. O Sistema exibe a mensagem de sucesso: "Aluno cadastrado com sucesso!".
+8. O Sistema aciona o fluxo alternativo de notificação por e-mail/push.
 
-**Registrar presença**  
-Permite que o professor registre a presença do aluno na academia.
+### Fluxos de Exceção
+* *FE01 - Campos Obrigatórios Vazios:* Se o Administrador não preencher dados essenciais, o sistema impede o salvamento, destaca os campos vazios e exibe a mensagem: "Erro: Preencha todos os campos obrigatórios".
+* *FE02 - Registro Duplicado:* Caso o CPF informado já possua cadastro, o sistema exibe: "Erro: Aluno já cadastrado no sistema" e retorna ao formulário para edição.
 
-**Visualizar treino**  
-Permite que o aluno consulte os treinos cadastrados para ele.
-
-**Consultar frequência**  
-Permite que o aluno visualize sua frequência de participação nas atividades da academia.
-
----
-
-# Caso de Uso Detalhado (Caso Crítico)
-
-## Caso de uso: Cadastrar aluno
-
-**Ator principal:** Administrador / Recepcionista
-
-**Descrição:**  
-Este caso de uso permite cadastrar um novo aluno no sistema, registrando suas informações pessoais para que ele possa ser gerenciado pela academia.
-
-### Fluxo principal
-
-1. O administrador acessa o sistema.
-2. O administrador seleciona a opção **"Cadastrar aluno"**.
-3. O sistema apresenta um formulário de cadastro.
-4. O administrador preenche os dados do aluno (nome, contato, data de matrícula, etc.).
-5. O sistema valida as informações inseridas.
-6. O sistema salva os dados do aluno no banco de dados.
-
-### Resultado esperado
-
-O aluno é cadastrado com sucesso e passa a constar na lista de alunos da academia.
+### Fluxo Alternativo
+* *FA01 - Notificação de Cadastro:* Após a confirmação do salvamento, o sistema envia automaticamente uma notificação ao aluno informando que sua matrícula foi realizada e enviando suas credenciais de acesso.
 
 ---
 
