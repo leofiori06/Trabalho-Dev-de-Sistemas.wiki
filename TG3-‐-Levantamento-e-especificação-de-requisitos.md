@@ -62,6 +62,5 @@ Os requisitos foram definidos com base nos artefatos das etapas anteriores (TG1 
 ---
 
 ## Integrantes do Grupo
-* Leonardo Fiori RA: 10736628
-* Felipe Berti RA: 10738105
-*
+- Leonardo Fiori RA: 10736628
+- Felipe Berti RA: 10738105
