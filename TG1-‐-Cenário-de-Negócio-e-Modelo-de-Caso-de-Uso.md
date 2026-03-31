@@ -21,7 +21,7 @@ O *GymManager* é um sistema de gerenciamento para academias que permite o cadas
 ### Critérios de qualidade do produto
 * *Usabilidade:* Interface intuitiva para facilitar o uso diário.
 * *Desempenho:* Respostas rápidas em consultas de banco de dados.
-* *Segurança:* Controle de acesso por níveis de usuário (RLS).
+* *Segurança:* Controle de acesso por níveis de usuário.
 * *Disponibilidade:* Acesso estável durante o horário de funcionamento.
 
 ---
