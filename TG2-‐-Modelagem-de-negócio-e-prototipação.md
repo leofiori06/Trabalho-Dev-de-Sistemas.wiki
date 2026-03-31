@@ -12,7 +12,8 @@ Além disso, foram utilizadas apenas associações simples entre as entidades, s
 
 ### **Diagrama de Domínio**
 
-![modelodedominio](https://github.com/user-attachments/assets/7dd3f628-1e32-4ebb-8771-25d0de238faf)
+![modelodominio](https://github.com/user-attachments/assets/cada64e2-6aa2-4260-b5bf-a220ed332c04)
+
 
 ---
 
