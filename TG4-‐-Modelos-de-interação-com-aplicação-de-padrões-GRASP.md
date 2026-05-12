@@ -4,8 +4,12 @@ O diagrama de sequência foi desenvolvido com base no caso de uso principal do s
 
 O objetivo do diagrama é representar a interação entre os objetos do sistema durante o processo de cadastro de um novo aluno, demonstrando a troca de mensagens entre interface, controle, entidades e persistência de dados.
 
+---
+
 ## Diagrama
-<img width="1376" height="768" alt="diagramasequencia" src="https://github.com/user-attachments/assets/d6ea1f5e-a6ba-437b-b9f9-01edf4c3d747" />
+<img alt="diagramasequencia" src="https://github.com/user-attachments/assets/d6ea1f5e-a6ba-437b-b9f9-01edf4c3d747" />
+
+---
 
 ## Aplicação dos Padrões GRASP
 
@@ -18,6 +22,8 @@ O padrão *Creator* foi utilizado no momento em que o AlunoController realiza a 
 Já o padrão *Information Expert* foi aplicado na entidade Aluno, responsável por armazenar e manipular as informações relacionadas ao aluno.
 
 A utilização desses padrões contribui para melhor organização do sistema, reduzindo acoplamento e facilitando manutenção e evolução da aplicação.
+
+---
 
 ## Integrantes do Grupo
 
