@@ -26,6 +26,6 @@ A utilização desses padrões contribui para melhor organização do sistema, r
 
 ---
 
-## Integrantes do Grupo
+## Integrante do Grupo
 
 - Leonardo Fiori RA: 10736628
