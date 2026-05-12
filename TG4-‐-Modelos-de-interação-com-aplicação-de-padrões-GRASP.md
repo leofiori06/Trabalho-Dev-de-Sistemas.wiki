@@ -7,7 +7,8 @@ O objetivo do diagrama é representar a interação entre os objetos do sistema 
 ---
 
 ## Diagrama
-<img alt="diagramasequencia" src="https://github.com/user-attachments/assets/d6ea1f5e-a6ba-437b-b9f9-01edf4c3d747" />
+
+<img alt="diagramadesequencia" src="https://github.com/user-attachments/assets/588beb65-7c03-4712-acf1-301987d797cd" />
 
 ---
 
