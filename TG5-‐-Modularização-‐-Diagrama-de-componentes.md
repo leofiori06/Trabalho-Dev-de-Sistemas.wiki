@@ -16,7 +16,7 @@ As conexões entre os componentes representam dependências e comunicação entr
 
 <img src="https://github.com/user-attachments/assets/b9369aab-be92-4106-bafb-06e1abf93a33" />
 
---
+---
 
 ## Integrante do Grupo
-- Leonardo Henriques Fiori da Costa   RA:10736628
+- Leonardo Fiori RA: 10736628
